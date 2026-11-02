@@ -1,5 +1,5 @@
 {
-  "lastChangelogVersion": "1.1.0",
+  "lastChangelogVersion": "1.4.0",
   "defaultProvider": "github-copilot",
   "defaultModel": "gpt-6.1-sol",
   "doubleEscapeAction": "none",
@@ -12,7 +12,8 @@
     "github-copilot/gpt-6-astra",
     "github-copilot/gpt-6-luna",
     "github-copilot/gpt-6-sol",
-    "github-copilot/gpt-6.1-sol"
+    "github-copilot/gpt-6.1-sol",
+    "github-copilot/claude-opus-5.5"
   ],
   "extensions": [
     "-extensions/pi-tmux-agents/src/index.ts"

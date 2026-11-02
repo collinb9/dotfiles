@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "ketch": {
+      "enabled": false
+    },
+    "aws-knowledge": {
+      "enabled": false
+    },
+    "azure-devops": {
+      "enabled": false
+    },
+    "confluence": {
+      "enabled": false
+    }
+  }
+}
