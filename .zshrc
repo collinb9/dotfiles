@@ -193,4 +193,4 @@ alias claude="claude --dangerously-skip-permissions"
 
 ################################### pi
 alias pi="pi --approve"
-
+export GPG_TTY=$(tty)

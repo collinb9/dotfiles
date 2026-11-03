@@ -384,6 +384,10 @@ install_dev_configs() {
     # screenrc
     safe_link "$DOTFILES_DIR/.screenrc" "$HOME/.screenrc"
 
+    # gnupg
+    safe_link "$DOTFILES_DIR/.gnupg/gpg-agent.conf" "$HOME/.gnupg/gpg-agent.conf"
+    chmod 700 "$HOME/.gnupg" 2>/dev/null || true
+
     # agent tools
     safe_link "$DOTFILES_DIR/.claude" "$HOME/.claude"
     safe_link "$DOTFILES_DIR/.agents" "$HOME/.agents"

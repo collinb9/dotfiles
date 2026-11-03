@@ -22,8 +22,8 @@
       ],
       "env": {
         "CONFLUENCE_URL": "https://trackman.atlassian.net/wiki",
-        "CONFLUENCE_USERNAME": "${CONFLUENCE_USERNAME}",
-        "CONFLUENCE_API_TOKEN": "${CONFLUENCE_API_TOKEN}",
+        "CONFLUENCE_USERNAME": "!pass show mcp/confluence-username",
+        "CONFLUENCE_API_TOKEN": "!pass show mcp/confluence-api-token",
         "READ_ONLY_MODE": "true",
         "ENABLED_TOOLS": "confluence_search,confluence_get_page,confluence_get_page_children,confluence_get_comments"
       },
@@ -45,7 +45,7 @@
         "repositories"
       ],
       "env": {
-        "PERSONAL_ACCESS_TOKEN": "${ADO_MCP_PAT}"
+        "PERSONAL_ACCESS_TOKEN": "!pass show mcp/ado-pat"
       },
       "exposure": "hidden",
       "toolExposure": {

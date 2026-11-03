@@ -6,6 +6,10 @@ function load_dotenv(){
 	fi
 }
 
+function unlock_secrets(){
+	pass show mcp/confluence-api-token >/dev/null
+}
+
 function mkcdir () {
 	mkdir -p -- "$1" &&
 		cd -P -- "$1"

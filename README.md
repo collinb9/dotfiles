@@ -327,6 +327,29 @@ shellcheck bin/*.sh
    ~/.dotfiles/setup.sh
    ```
 
+### Run Pi with Secrets
+Pi's MCP config and the Confluence skill read credentials from `pass`, not from environment variables. This keeps tokens out of Pi's environment and out of the shells it starts.
+
+1. Create a GPG key and the password store (once):
+   ```bash
+   sudo apt install pass
+   gpg --quick-generate-key "pi secrets <you@example.com>" default default never
+   pass init <key-fingerprint>
+   ```
+2. Store the credentials (once):
+   ```bash
+   pass insert mcp/confluence-username
+   pass insert mcp/confluence-api-token
+   pass insert mcp/ado-pat
+   ```
+3. Unlock the GPG agent, then start Pi:
+   ```bash
+   unlock_secrets
+   pi
+   ```
+
+`.gnupg/gpg-agent.conf` caches the passphrase for 8 hours. When the cache expires, run `unlock_secrets` in another shell, then `/mcp reconnect <server>` in Pi. While the cache is unlocked, Pi's commands can also read the secrets.
+
 ### Add New Configuration
 1. Add the file to the appropriate directory in `~/.dotfiles`
 2. Update `setup.sh` with the new symbolic link
