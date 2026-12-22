@@ -8,15 +8,15 @@ return {
 			workspaces = {
 				{
 					name = "Work",
-					path = "~/personal/obsidian/Work",
+					path = "~/personal/obsidian-vaults/Work",
 				},
 				{
 					name = "Agents",
-					path = "~/personal/obsidian/Agents",
+					path = "~/personal/obsidian-vaults/Agents",
 				},
 				{
 					name = "Personal",
-					path = "~/personal/obsidian/Personal",
+					path = "~/personal/obsidian-vaults/Personal",
 				},
 			},
 
