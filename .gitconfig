@@ -4,5 +4,6 @@
     path = work.gitconfig
 [safe]
 	directory = /home/bco/Work/pitcher/local-tests
+	directory = /mnt/c/Users/bco/OneDrive - Trackman/Documents/ObsidianVault
 [core]
 	excludesFile = /home/ubuntu/.config/git/ignore
