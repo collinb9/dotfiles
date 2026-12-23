@@ -1,5 +1,5 @@
 {
-  "lastChangelogVersion": "1.5.2",
+  "lastChangelogVersion": "1.11.0",
   "defaultProvider": "github-copilot",
   "defaultModel": "gpt-6.1-sol",
   "doubleEscapeAction": "none",
@@ -9,11 +9,11 @@
   "packages": [],
   "hideThinkingBlock": true,
   "enabledModels": [
-    "github-copilot/gpt-6-astra",
     "github-copilot/gpt-6-luna",
-    "github-copilot/gpt-6-sol",
-    "github-copilot/gpt-6.1-sol",
-    "github-copilot/claude-opus-5.5"
+    "github-copilot/claude-opus-5.5",
+    "github-copilot/gpt-6.3-astra",
+    "github-copilot/gpt-6.2-sol",
+    "github-copilot/gpt-6.1-terra"
   ],
   "extensions": [
     "-extensions/pi-tmux-agents/src/index.ts"
