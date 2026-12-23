@@ -1,4 +1,4 @@
--- Developer tools - telescope, harpoon, conform, lint
+-- Developer tools - telescope, grapple, conform, lint
 -- These are invoked via specific commands or keymaps
 
 return {
@@ -71,155 +71,93 @@ return {
 		end,
 	},
 
-	-- Harpoon - quick file navigation
+	-- Grapple - quick file navigation
 	{
-		"ThePrimeagen/harpoon",
-		dependencies = { "nvim-lua/plenary.nvim" },
+		"cbochs/grapple.nvim",
+		opts = {
+			scope = "git",
+			icons = false,
+			status = false,
+		},
 		keys = {
 			{
 				"<leader>a",
 				function()
-					require("harpoon.mark").add_file()
+					require("grapple").tag()
 				end,
-				desc = "Harpoon add file",
+				desc = "Tag current file",
 			},
 			{
 				"<leader>ha",
 				function()
-					require("harpoon.ui").toggle_quick_menu()
+					require("grapple").toggle_tags()
 				end,
-				desc = "Harpoon menu",
+				desc = "Grapple menu",
 			},
 			{
 				"<leader>1",
 				function()
-					require("harpoon.ui").nav_file(1)
+					require("grapple").select({ index = 1 })
 				end,
-				desc = "Harpoon file 1",
+				desc = "Grapple file 1",
 			},
 			{
 				"<leader>2",
 				function()
-					require("harpoon.ui").nav_file(2)
+					require("grapple").select({ index = 2 })
 				end,
-				desc = "Harpoon file 2",
+				desc = "Grapple file 2",
 			},
 			{
 				"<leader>3",
 				function()
-					require("harpoon.ui").nav_file(3)
+					require("grapple").select({ index = 3 })
 				end,
-				desc = "Harpoon file 3",
+				desc = "Grapple file 3",
 			},
 			{
 				"<leader>4",
 				function()
-					require("harpoon.ui").nav_file(4)
+					require("grapple").select({ index = 4 })
 				end,
-				desc = "Harpoon file 4",
+				desc = "Grapple file 4",
 			},
 			{
 				"<leader>5",
 				function()
-					require("harpoon.ui").nav_file(5)
+					require("grapple").select({ index = 5 })
 				end,
-				desc = "Harpoon file 5",
+				desc = "Grapple file 5",
 			},
 			{
 				"<leader>6",
 				function()
-					require("harpoon.ui").nav_file(6)
+					require("grapple").select({ index = 6 })
 				end,
-				desc = "Harpoon file 6",
+				desc = "Grapple file 6",
 			},
 			{
 				"<leader>7",
 				function()
-					require("harpoon.ui").nav_file(7)
+					require("grapple").select({ index = 7 })
 				end,
-				desc = "Harpoon file 7",
+				desc = "Grapple file 7",
 			},
 			{
 				"<leader>8",
 				function()
-					require("harpoon.ui").nav_file(8)
+					require("grapple").select({ index = 8 })
 				end,
-				desc = "Harpoon file 8",
+				desc = "Grapple file 8",
 			},
 			{
 				"<leader>9",
 				function()
-					require("harpoon.ui").nav_file(9)
+					require("grapple").select({ index = 9 })
 				end,
-				desc = "Harpoon file 9",
-			},
-			{
-				"<leader><F1>",
-				function()
-					require("harpoon.tmux").gotoTerminal(1)
-				end,
-				desc = "Harpoon tmux 1",
-			},
-			{
-				"<leader><F2>",
-				function()
-					require("harpoon.tmux").gotoTerminal(2)
-				end,
-				desc = "Harpoon tmux 2",
-			},
-			{
-				"<leader><F3>",
-				function()
-					require("harpoon.tmux").gotoTerminal(3)
-				end,
-				desc = "Harpoon tmux 3",
-			},
-			{
-				"<leader><F4>",
-				function()
-					require("harpoon.tmux").gotoTerminal(4)
-				end,
-				desc = "Harpoon tmux 4",
-			},
-			{
-				"<leader>c<F1>",
-				function()
-					require("harpoon.tmux").sendCommand(1, 1)
-				end,
-				desc = "Harpoon send 1",
-			},
-			{
-				"<leader>c<F2>",
-				function()
-					require("harpoon.tmux").sendCommand(1, 2)
-				end,
-				desc = "Harpoon send 2",
-			},
-			{
-				"<leader>c<F3>",
-				function()
-					require("harpoon.tmux").sendCommand(1, 3)
-				end,
-				desc = "Harpoon send 3",
-			},
-			{
-				"<leader>c<F4>",
-				function()
-					require("harpoon.tmux").sendCommand(1, 4)
-				end,
-				desc = "Harpoon send 4",
-			},
-			{
-				"<leader>cm",
-				function()
-					require("harpoon.cmd-ui").toggle_quick_menu()
-				end,
-				desc = "Harpoon cmd menu",
+				desc = "Grapple file 9",
 			},
 		},
-		config = function()
-			require("config.harpoon")
-		end,
 	},
 
 	-- Conform - formatting
