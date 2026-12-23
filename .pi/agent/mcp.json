@@ -11,7 +11,6 @@
       "env": {
         "KETCH_MCP_TOOLS": "search,scrape"
       },
-      "enabled": false,
       "exposure": "codemode",
       "description": "Search the web and fetch web pages as clean markdown for external research."
     },
@@ -22,13 +21,14 @@
       ],
       "env": {
         "CONFLUENCE_URL": "https://trackman.atlassian.net/wiki",
-        "CONFLUENCE_USERNAME": "!pass show mcp/confluence-username",
-        "CONFLUENCE_API_TOKEN": "!pass show mcp/confluence-api-token",
+        "CONFLUENCE_USERNAME": "!PASSWORD_STORE_GPG_OPTS=--pinentry-mode=error pass show mcp/confluence-username",
+        "CONFLUENCE_API_TOKEN": "!PASSWORD_STORE_GPG_OPTS=--pinentry-mode=error pass show mcp/confluence-api-token",
         "READ_ONLY_MODE": "true",
         "ENABLED_TOOLS": "confluence_search,confluence_get_page,confluence_get_page_children,confluence_get_comments"
       },
       "exposure": "codemode",
-      "description": "Search and read Trackman Confluence pages and comments."
+      "description": "Search and read Confluence pages and comments.",
+      "enabled": false
     },
     "azure-devops": {
       "command": "npx",
@@ -45,7 +45,7 @@
         "repositories"
       ],
       "env": {
-        "PERSONAL_ACCESS_TOKEN": "!pass show mcp/ado-pat"
+        "PERSONAL_ACCESS_TOKEN": "!PASSWORD_STORE_GPG_OPTS=--pinentry-mode=error pass show mcp/ado-pat"
       },
       "exposure": "hidden",
       "toolExposure": {
@@ -59,8 +59,7 @@
         "repo_file": "codemode",
         "repo_pull_request_thread": "codemode"
       },
-      "description": "Search and read Azure DevOps tickets, comments, history, and queries.",
-      "enabled": false
+      "description": "Search and read Azure DevOps tickets, comments, history, and queries."
     },
     "aws-knowledge": {
       "url": "https://knowledge-mcp.global.api.aws",

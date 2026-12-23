@@ -1,10 +1,10 @@
 {
   "mcpServers": {
     "ketch": {
-      "enabled": false
+      "enabled": true
     },
     "aws-knowledge": {
-      "enabled": false
+      "enabled": true
     },
     "azure-devops": {
       "enabled": false
